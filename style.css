@@ -330,20 +330,16 @@ img {
     filter: brightness(1.2);
   }
   
-  /* MOBILE FIX */
-  @media (max-width: 640px) {
-    .footer-bottom {
-      flex-direction: column !important;
-    }
-  
-    /* Social icons behave nicely on mobile */
-    .absolute {
-      position: static !important;
-      transform: none !important;
-      margin-bottom: 6px;
-      justify-content: center;
-    }
+  /* MOBILE FIX — Only affect footer icons */
+@media (max-width: 640px) {
+  .footer .absolute {
+    position: static !important;
+    transform: none !important;
+    margin-bottom: 6px;
+    justify-content: center;
   }
+}
+
   
   
 
