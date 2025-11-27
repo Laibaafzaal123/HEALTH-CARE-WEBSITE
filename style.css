@@ -1,0 +1,352 @@
+/* =======================
+   General Text Shadow
+======================= */
+.text-shadow {
+    text-shadow: 5px 5px 20px rgba(0,0,0,0.25);
+}
+
+/* =======================
+   Hero Section Responsiveness
+======================= */
+@media (max-width: 1024px) {
+  .hero-img-wrapper {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+
+  .floating-card-1 {
+    top: 20px !important;
+    right: 20px !important;
+    width: 150px !important;
+  }
+
+  .floating-card-2 {
+    left: 10px !important;
+    bottom: 120px !important;
+    width: 200px !important;
+  }
+
+  .floating-card-3 {
+    right: 15px !important;
+    bottom: 10px !important;
+    width: 160px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .floating-card-1 {
+    top: 10px !important;
+    right: 10px !important;
+    width: 130px !important;
+  }
+
+  .floating-card-2 {
+    left: 5px !important;
+    bottom: 140px !important;
+    font-size: 12px !important;
+    width: 170px !important;
+  }
+
+  .floating-card-3 {
+    right: 10px !important;
+    bottom: 5px !important;
+    width: 140px !important;
+  }
+}
+
+/* =======================
+   Testimonials
+======================= */
+.testimonial-box {
+  top: -50px;
+  right: 0;
+  transform: rotate(-3deg);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-box:hover {
+  transform: rotate(0deg);
+}
+
+@media (max-width: 1024px) {
+  .testimonial-box {
+    top: -40px;  
+    right: 0;
+    width: 18rem; 
+  }
+}
+
+@media (max-width: 640px) {
+  .testimonial-box {
+    top: -80px; 
+    left: -10px; 
+    right: 0;
+    width: 15rem;
+    font-size: 10px !important;
+  }
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background-color: #f0f8ff; 
+  border-radius: 15px;
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  max-width: 45%;
+  display: flex;
+  align-items: flex-start;
+  border: 1px solid #cceeff; 
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.profile-picture {
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+  flex-shrink: 0; 
+  border-radius: 50%;
+} 
+
+.quote-area {
+  flex-grow: 1;
+}
+
+.quote-text {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.quoter-name {
+  font-size: 14px;
+  color: #555;
+  font-weight: bold;
+  text-align: right;
+}
+
+.testimonial-card.left {
+  transform: rotate(-1deg);
+}
+
+.testimonial-card.right {
+  transform: rotate(1deg);
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    max-width: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-picture {
+    margin-bottom: 10px;
+    margin-right: 0;
+  }
+
+  .quoter-name {
+    text-align: center;
+  }
+}
+
+/* =======================
+   Footer Styling
+======================= */
+.footer {
+  border-top: 2px solid #00bfff;
+  background-color: #1e3a8a;
+  color: white;
+  padding: 15px 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer .social-icons {
+  position: absolute;
+  left: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.footer .social-icons a img {
+  width: 28px;
+  transition: all 0.3s ease;
+  filter: brightness(1);
+}
+
+.footer .social-icons a img:hover {
+  transform: scale(1.2) rotate(10deg);
+  filter: brightness(1.5);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.footer p:hover {
+  color: #00bfff;
+  text-shadow: 2px 2px 12px rgba(0,191,255,0.6);
+}
+
+@media (max-width: 640px) {
+  .footer .social-icons {
+    left: 5px;
+    gap: 8px;
+  }
+
+  .footer p {
+    font-size: 12px;
+  }
+}
+
+/* =======================
+   Slide-down animation for mobile menu
+======================= */
+@keyframes slideDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+}
+
+.animate-slide-down {
+  animation: slideDown 0.3s ease forwards;
+}
+
+/* Optional overlay for mobile menu */
+#mobile-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 10;
+}
+
+#mobile-overlay.active {
+  display: block;
+}
+
+/* =======================
+   Buttons Styling
+======================= */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+/* Join Us button (blue gradient) */
+.btn-join {
+  background: linear-gradient(90deg, #1e3a8a, #00bfff);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 191, 255, 0.4);
+}
+
+.btn-join:hover {
+  background: linear-gradient(90deg, #00bfff, #1e3a8a);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 191, 255, 0.5);
+}
+
+/* Book Appointment button (white with blue border) */
+.btn-book {
+  background-color: white;
+  color: #1e3a8a;
+  border: 2px solid #1e3a8a;
+}
+
+.btn-book:hover {
+  background-color: #1e3a8a;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(30, 58, 138, 0.4);
+}
+/* =======================
+   Global Image Hover Effects
+======================= */
+
+img {
+    transition: 
+      transform 0.4s ease,
+      filter 0.4s ease,
+      box-shadow 0.4s ease;
+    transform-origin: center;
+  }
+  
+  /* Hover animation */
+  img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.07);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  }
+  
+  /* Optional floating animation (for premium feel) */
+  .img-float {
+    animation: floatImage 3s ease-in-out infinite;
+  }
+  
+  @keyframes floatImage {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+  }
+  .iconFx {
+    transition: transform 0.25s ease, filter 0.25s ease;
+  }
+  
+  .iconFx:hover {
+    transform: scale(1.15) rotate(6deg);
+    filter: brightness(1.2);
+  }
+  
+  /* MOBILE FIX */
+  @media (max-width: 640px) {
+    .footer-bottom {
+      flex-direction: column !important;
+    }
+  
+    /* Social icons behave nicely on mobile */
+    .absolute {
+      position: static !important;
+      transform: none !important;
+      margin-bottom: 6px;
+      justify-content: center;
+    }
+  }
+  
+  
+
+
+  
+  
